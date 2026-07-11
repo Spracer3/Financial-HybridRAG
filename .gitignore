@@ -1,0 +1,48 @@
+# ─── Environment & Secrets ───────────────────────────────────────────────────
+.env
+.env.*
+*.env
+
+# ─── Markdown files (keep only architecture_diagram.md) ──────────────────────
+*.md
+!architecture_diagram.md
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+
+# ─── Virtual Environments ────────────────────────────────────────────────────
+myenv/
+venv/
+.venv/
+env/
+Env/
+
+# ─── Jupyter Notebooks (optional: remove next 2 lines to include notebooks) ──
+# *.ipynb
+# .ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# ─── Large data / DB files ───────────────────────────────────────────────────
+db/
+docs/
+chunks_export.json
+
+# ─── OS & IDE ────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+*.log
